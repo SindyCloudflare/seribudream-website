@@ -28,6 +28,7 @@ class PageController extends Controller
     public function rooms(): View
     {
         return view('hotel.rooms', [
+            'roomsIntro' => HomeSection::forSection(HotelHomeSection::RoomsIntro)->active()->first(),
             'rooms' => Room::query()->active()->ordered()->get(),
             'contact' => Contact::query()->active()->first(),
         ]);

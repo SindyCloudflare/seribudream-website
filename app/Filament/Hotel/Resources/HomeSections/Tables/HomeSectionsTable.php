@@ -35,6 +35,7 @@ class HomeSectionsTable
                         HotelHomeSection::Story => 'Story',
                         HotelHomeSection::Features => 'Features',
                         HotelHomeSection::Offer => 'Offer',
+                        HotelHomeSection::RoomsIntro => 'Rooms Intro',
                         default => (string) $state,
                     })
                     ->searchable()
