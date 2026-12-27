@@ -254,6 +254,20 @@ class HotelSeeder extends Seeder
                 'is_active' => true,
                 'config' => [],
             ],
+            // Rooms page intro
+            [
+                'section' => HotelHomeSection::RoomsIntro->value,
+                'title' => 'Rooms Page Intro',
+                'eyebrow' => null,
+                'body' => null,
+                'image_url' => 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1400&q=85',
+                'image_alt' => 'Warm bungalow room interior',
+                'link_url' => null,
+                'link_label' => null,
+                'sort_order' => 1,
+                'is_active' => true,
+                'config' => [],
+            ],
         ];
 
         foreach ($homeSections as $section) {
