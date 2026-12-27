@@ -9,6 +9,7 @@ enum HotelHomeSection: string
     case Story = 'story';
     case Features = 'features';
     case Offer = 'offer';
+    case RoomsIntro = 'rooms_intro';
 
     public function label(): string
     {
@@ -18,6 +19,7 @@ enum HotelHomeSection: string
             self::Story => 'Story Section',
             self::Features => 'Feature Item',
             self::Offer => 'Offer Section',
+            self::RoomsIntro => 'Rooms Page Intro',
         };
     }
 }
