@@ -68,19 +68,6 @@
           src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=88"
           alt="Warmly lit restaurant dining room with tables set for dinner"/>
     @endif
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="hero-content">
-      <p class="eyebrow light" data-text="restaurant_hero_eyebrow">GOOD FOOD · SLOW MOMENTS · LOVINA</p>
-      <h1 data-text="restaurant_hero_title">A table for<br><em>beautiful moments.</em></h1>
-      <p class="hero-intro" data-text="restaurant_hero_description">Gather close, savour every bite, and let the island set the pace.</p>
-      <div class="hero-actions">
-        <a class="button button-light" href="#menu"><span data-text="restaurant_hero_button">Discover our menu</span><span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-    <div class="hero-caption">
-      <span data-text="restaurant_hero_caption_left">1000 DREAM RESTAURANT</span><i aria-hidden="true"></i>
-      <span data-text="restaurant_hero_caption_right">PEMARON · LOVINA</span>
-    </div>
   </section>
 
   <!-- STORY -->
