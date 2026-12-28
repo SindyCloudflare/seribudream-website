@@ -89,7 +89,7 @@
         <p class="section-lead">
           Our Restaurant overlooks the beach and serves both local and international cuisines. It has a spectacular view
           and is perfect for a romantic dinner, our Resort is located 5 minutes from Central Lovina and Singaraja Town, we
-          provide free
+          provide free transport from hotel. we can arrange local tours and transportation.
         </p>
       </div>
       <div class="featured-grid">
