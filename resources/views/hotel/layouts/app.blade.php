@@ -36,7 +36,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&amp;family=Vollkorn:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet"/>
-<link href="{{ asset('assets/hotel/style.css') }}" rel="stylesheet"/>
+<link href="{{ asset('assets/hotel/style.css') }}?v={{ filemtime(public_path('assets/hotel/style.css')) }}" rel="stylesheet"/>
 @stack('styles')
 @stack('structured_data')
 <style>

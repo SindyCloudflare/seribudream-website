@@ -31,7 +31,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Vollkorn:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ asset('assets/restaurant/base.css') }}">
   <link rel="stylesheet" href="{{ asset('assets/restaurant/subpages.css') }}">
-  <link rel="stylesheet" href="{{ asset('assets/restaurant/restaurant.css') }}">
+  <link rel="stylesheet" href="{{ asset('assets/restaurant/restaurant.css') }}?v={{ filemtime(public_path('assets/restaurant/restaurant.css')) }}">
   @stack('styles')
   @stack('structured_data')
 <style>
