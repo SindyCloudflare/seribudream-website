@@ -277,13 +277,6 @@
       </div>
       <div class="restaurant-gallery">
         @php
-          $momentCaptions = [
-            'A place to gather',
-            'Fresh from the kitchen',
-            'Evenings around the table',
-            'A little island freshness',
-            'Made for lingering',
-          ];
           $momentFallbacks = [
             'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85',
             'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85',
@@ -299,17 +292,16 @@
             'Restaurant dining room in warm evening light',
           ];
         @endphp
-        @foreach ($momentCaptions as $index => $caption)
+        @foreach ($momentFallbacks as $index => $fallbackUrl)
           @php
             $moment = $momentItems->get($index);
-            $momentImage = $moment?->resolvedImageUrl() ?? ($momentFallbacks[$index] ?? null);
+            $momentImage = $moment?->resolvedImageUrl() ?? $fallbackUrl;
             $momentAlt = $moment?->image_alt ?? ($momentAlts[$index] ?? 'Restaurant moment');
             $momentTall = $index === 0 ? ' gallery-item-tall' : '';
           @endphp
           <figure class="gallery-item{{ $momentTall }}"><img data-image="restaurant_moment_image_{{ $index + 1 }}"
               data-zoomable src="{{ $momentImage }}" alt="{{ $momentAlt }}"
               data-alt="restaurant_moment_alt_{{ $index + 1 }}">
-            <figcaption data-text="restaurant_moment_caption_{{ $index + 1 }}">{{ $caption }}</figcaption>
           </figure>
         @endforeach
       </div>
