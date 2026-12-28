@@ -55,15 +55,6 @@
         @foreach ($heroSlides as $index => $slide)
             <div class="hero-slide{{ $loop->first ? ' is-active' : '' }}" data-hero-slide="{{ $loop->index }}">
                 <img alt="{{ $slide->image_alt ?: 'Ocean waves along the coast of Bali' }}" class="hero-bg" data-image="hero_{{ $loop->index }}" data-zoomable src="{{ $slide->resolvedImageUrl() }}"/>
-                <div class="hero-shade"></div>
-                <div class="hero-content">
-                    <p class="eyebrow light">A QUIETER CORNER OF NORTH BALI</p>
-                    <h1 data-text="hero_title">A quieter<br/><em>edge of the sea.</em></h1>
-                    <p class="hero-intro" data-text="hero_description">A peaceful coastal hideaway shaped by warm Balinese hospitality, gentle ocean days and thoughtful dining.</p>
-                    <div class="hero-actions">
-                        <a class="button button-light" href="#experiences">Discover our place <span>↗</span></a>
-                    </div>
-                </div>
             </div>
         @endforeach
         @if ($heroSlides->count() > 1)
@@ -78,17 +69,7 @@
     </div>
 @else
     <img alt="Ocean waves along the coast of Bali" class="hero-bg" data-image="hero" data-zoomable src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=2200&amp;q=88"/>
-    <div class="hero-shade"></div>
-    <div class="hero-content">
-        <p class="eyebrow light">A QUIETER CORNER OF NORTH BALI</p>
-        <h1 data-text="hero_title">A quieter<br/><em>edge of the sea.</em></h1>
-        <p class="hero-intro" data-text="hero_description">A peaceful coastal hideaway shaped by warm Balinese hospitality, gentle ocean days and thoughtful dining.</p>
-        <div class="hero-actions">
-            <a class="button button-light" href="#experiences">Discover our place <span>↗</span></a>
-        </div>
-    </div>
 @endif
-<div class="hero-caption"><span>1000 DREAM BUNGALOW</span><i></i><span>LOVINA · NORTH BALI</span></div>
 </section>
 <section class="experience-section section-wrap" id="experiences">
 <div class="section-heading featured-heading">
