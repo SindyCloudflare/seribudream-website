@@ -283,7 +283,7 @@ class HotelSeeder extends Seeder
                 'phone' => '+62 813-3974-8844',
                 'email' => null,
                 'location_eyebrow' => 'FIND YOUR WAY TO US',
-                'location_title' => 'A little closer to <em>the sea.</em>',
+                'location_title' => 'Situated right on <em>the beachfront.</em>',
                 'address' => '1000 Dream Bungalow · Lovina, North Bali, Indonesia',
                 'google_maps_url' => 'https://www.google.com/maps/search/?api=1&query=1000%20Dream%20Bungalow%20Pemaron%20Lovina%20Bali',
                 'google_maps_embed_url' => 'https://www.google.com/maps?q=1000%20Dream%20Bungalow%20Pemaron%20Lovina%20Bali&output=embed',
